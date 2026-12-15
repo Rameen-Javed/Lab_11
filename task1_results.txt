@@ -1,0 +1,13 @@
+Reflection Questions
+
+1. Why do we save the fitted pipeline instead of only the logistic regression classifier?
+
+We save the complete fitted pipeline because it includes both the StandardScaler and Logistic Regression model. This ensures that new customer data is scaled in the same way before making predictions.
+
+2. What does the subscription probability in the Streamlit app represent?
+
+The subscription probability represents the model's estimated chance that a customer will subscribe to the bank's term deposit. For example, a Yes probability of 10.88% means the model estimates a 10.88% chance of subscription.
+
+3. How did you verify the LLM’s suggestion, and why should zero balances not be removed automatically?
+
+I verified the LLM's suggestion by running the suggested pandas code and comparing its results with independent checks using count() and len(). Zero balances should not be removed automatically because they can be genuine customer account balances, not missing or invalid values.
